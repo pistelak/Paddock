@@ -3,6 +3,18 @@
     <channel>
         <title>Paddock</title>
         <item>
+            <title>0.2.30</title>
+            <pubDate>Tue, 15 Dec 2026 03:06:58 +0000</pubDate>
+            <link>https://github.com/pistelak/Paddock</link>
+            <sparkle:version>0.2.30</sparkle:version>
+            <sparkle:shortVersionString>0.2.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul><li>libghostty-spm 2.2.2026120701 → 2.2.2026121401 (<a href="https://github.com/Lakr233/libghostty-spm/releases/tag/2.2.2026121401">upstream release notes</a>)</li></ul>
+<p><a href="https://github.com/pistelak/Paddock/releases/tag/v0.2.30">Full release notes on GitHub</a></p>
+]]></description>
+            <enclosure url="https://github.com/pistelak/Paddock/releases/download/v0.2.30/Paddock-0.2.30.zip" length="13493677" type="application/octet-stream" sparkle:edSignature="xrHSqsHcDj/hAht9BnA+US3CJT8upsbBN2nzzyPlf2Mbaskefm4pKxmoWsxu1NNkNzgrLHyElS+CQiUxyBSiDA=="/>
+        </item>
+        <item>
             <title>0.2.29</title>
             <pubDate>Tue, 08 Dec 2026 04:18:58 +0000</pubDate>
             <link>https://github.com/pistelak/Paddock</link>
